@@ -20,17 +20,24 @@
 
 ---
 
-<h2 align="center">🕹️ PLAYER PROFILE</h2>
+<h2 align="center">🕹️ PROFILE</h2>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PLAYER-NAYYA%20ALTA%20NAMIRA-FFD700?style=for-the-badge&labelColor=111111" />
+  <h1><b>NAYYA ALTA NAMIRA</b></h1>
 
-  <br><br>
+  <p>
+    <b>Developer & IT Enthusiast</b>
+  </p>
 
-  <img src="https://img.shields.io/badge/CLASS-Developer%20%26%20IT%20Enthusiast-222222?style=for-the-badge&logo=github&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/STATUS-Always%20Learning-222222?style=for-the-badge&logo=rocket&logoColor=FFD700" />
+  <p>
+    I am an IT enthusiast with a background in Computer and Network Engineering
+    and an interest in software development, database management, and information systems.
+    <br>
+    I enjoy exploring technology, developing digital solutions, solving technical problems,
+    and continuously improving my skills.
+  </p>
 
-  <br><br>
+  <br>
 
   <h3>🎮 AREAS OF INTEREST</h3>
 
@@ -50,7 +57,6 @@
     and continuously developing new skills.</i>
   </p>
 </div>
-
 
 ---
 
