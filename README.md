@@ -20,11 +20,11 @@
 
 ---
 
-
 <h2 align="center">🕹️ PLAYER PROFILE</h2>
 
 <div align="center">
   <img src="https://img.shields.io/badge/PLAYER-NAYYA%20ALTA%20NAMIRA-FFD700?style=for-the-badge&labelColor=111111" />
+
   <br><br>
 
   <img src="https://img.shields.io/badge/CLASS-Developer%20%26%20IT%20Enthusiast-222222?style=for-the-badge&logo=github&logoColor=FFD700" />
@@ -32,44 +32,22 @@
 
   <br><br>
 
-  <table>
-    <tr>
-      <td align="center" width="160">
-        <h3>💻</h3>
-        <b>SOFTWARE</b>
-        <br>
-        <sub>Development</sub>
-      </td>
-      <td align="center" width="160">
-        <h3>🌐</h3>
-        <b>NETWORK</b>
-        <br>
-        <sub>Infrastructure</sub>
-      </td>
-      <td align="center" width="160">
-        <h3>🖥️</h3>
-        <b>SYSTEM</b>
-        <br>
-        <sub>Server & Linux</sub>
-      </td>
-      <td align="center" width="160">
-        <h3>🔌</h3>
-        <b>HARDWARE</b>
-        <br>
-        <sub>Embedded Systems</sub>
-      </td>
-    </tr>
-  </table>
+  <h3>🎮 AREAS OF INTEREST</h3>
 
+  <img src="https://img.shields.io/badge/💻-Software_Development-222222?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🌐-Networking-222222?style=for-the-badge" />
   <br>
-  <p>
-    <b>MISSION:</b><br>
-    Create, Connect, and Innovate.
-  </p>
+  <img src="https://img.shields.io/badge/🖥️-Server_&_Linux-222222?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🔌-Embedded_Systems-222222?style=for-the-badge" />
 
+  <br><br>
+
+  <h3>🚀 MY MISSION</h3>
   <p>
-    Exploring technology, building practical projects,<br>
-    and continuously developing new skills.
+    <b>Create, Connect, and Innovate.</b>
+    <br>
+    <i>Exploring technology, building practical projects,<br>
+    and continuously developing new skills.</i>
   </p>
 </div>
 
