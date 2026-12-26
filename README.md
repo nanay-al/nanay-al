@@ -20,24 +20,59 @@
 
 ---
 
+
 <h2 align="center">🕹️ PLAYER PROFILE</h2>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/PLAYER-NAYYA%20ALTA%20NAMIRA-FFD700?style=for-the-badge&labelColor=111111" />
+  <br><br>
 
-| PLAYER | INFORMATION |
-|:---:|:---|
-| Name | Nayya |
-| Role | Developer & IT Enthusiast |
-| Main Interests | Software, Networking & Infrastructure |
-| Focus | Exploring Technology |
-| Current Mode | Always Learning |
-| Mission | Create, Connect, and Innovate |
+  <img src="https://img.shields.io/badge/CLASS-Developer%20%26%20IT%20Enthusiast-222222?style=for-the-badge&logo=github&logoColor=FFD700" />
+  <img src="https://img.shields.io/badge/STATUS-Always%20Learning-222222?style=for-the-badge&logo=rocket&logoColor=FFD700" />
 
+  <br><br>
+
+  <table>
+    <tr>
+      <td align="center" width="160">
+        <h3>💻</h3>
+        <b>SOFTWARE</b>
+        <br>
+        <sub>Development</sub>
+      </td>
+      <td align="center" width="160">
+        <h3>🌐</h3>
+        <b>NETWORK</b>
+        <br>
+        <sub>Infrastructure</sub>
+      </td>
+      <td align="center" width="160">
+        <h3>🖥️</h3>
+        <b>SYSTEM</b>
+        <br>
+        <sub>Server & Linux</sub>
+      </td>
+      <td align="center" width="160">
+        <h3>🔌</h3>
+        <b>HARDWARE</b>
+        <br>
+        <sub>Embedded Systems</sub>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+  <p>
+    <b>MISSION:</b><br>
+    Create, Connect, and Innovate.
+  </p>
+
+  <p>
+    Exploring technology, building practical projects,<br>
+    and continuously developing new skills.
+  </p>
 </div>
 
-<p align="center">
-  Interested in software development, computer networking, server administration, and embedded systems. I enjoy exploring technology, experimenting with different tools, and building practical projects.
-</p>
 
 ---
 
