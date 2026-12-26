@@ -4,14 +4,21 @@
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=650&height=50&lines=HELLO%2C+WORLD!;WELCOME+TO+MY+ARCADE;EXPLORE.+BUILD.+INNOVATE](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=12\&duration=3000\&pause=1000\&color=FFD700\&center=true\&vCenter=true\&width=650\&height=50\&lines=HELLO%2C+WORLD!;WELCOME+TO+MY+ARCADE;EXPLORE.+BUILD.+INNOVATE)." />
 
-### 👾 Welcome to My Digital Playground!
 
-*Exploring technology, building solutions, and turning ideas into reality.*
+## 👾 PAC-MAN ARCADE
 
-\
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nanay-al/nanay-al/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nanay-al/nanay-al/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/nanay-al/nanay-al/output/pacman-contribution-graph.svg" width="100%">
+</picture>
 
-\</div>
+*Eat dots, write code, and keep leveling up!*
+
+</div>
+
 
 ---
 
