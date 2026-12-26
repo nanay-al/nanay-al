@@ -34,7 +34,8 @@
     and an interest in software development, database management, and information systems.
     <br>
     I enjoy exploring technology, developing digital solutions, solving technical problems,
-    and continuously improving my skills.
+    and continuously improving my skills. <br>
+    Currently exploring Linux administration, networking, and server technologies.
   </p>
 
   <br>
