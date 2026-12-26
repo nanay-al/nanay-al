@@ -87,8 +87,8 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash" />
   <br><br>
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/RouterOS-293239?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" />
+  <img src="https://img.shields.io/badge/RouterOS-293239?style=for-the-badge&logo=mikrotik&logoColor=white" />
   <img src="https://img.shields.io/badge/WinBox-293239?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/PuTTY-005B9A?style=for-the-badge&logoColor=white" />
@@ -103,14 +103,15 @@
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
   <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
   <img src="https://img.shields.io/badge/Webmin-7DA0D0?style=for-the-badge&logoColor=white" />
+  <br><br>
   <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
   <br><br>
-  <img src="https://img.shields.io/badge/DNS_Server-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DHCP_Server-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FTP_Server-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Web_Server-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Web_Hosting-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DNS_Server-333333?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/DHCP_Server-333333?style=for-the-badge&logo=serverfault&logoColor=white" />
+  <img src="https://img.shields.io/badge/FTP_Server-333333?style=for-the-badge&logo=filezilla&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web_Server-333333?style=for-the-badge&logo=serverfault&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web_Hosting-333333?style=for-the-badge&logo=hostinger&logoColor=white" />
 </div>
 
 <h3 align="center">🔌 EMBEDDED SYSTEMS & ELECTRONICS</h3>
